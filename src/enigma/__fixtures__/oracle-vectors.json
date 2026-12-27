@@ -1,0 +1,2189 @@
+[
+ {
+  "name": "directed-m3-1",
+  "kind": "M3",
+  "rotors": [
+   "I",
+   "II",
+   "III"
+  ],
+  "rings": [
+   0,
+   0,
+   0
+  ],
+  "positions": [
+   0,
+   3,
+   20
+  ],
+  "reflector": "B",
+  "plugboard": "",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "AAAAAA",
+  "ciphertext": "EQIBMG",
+  "finalDisplay": "BFA"
+ },
+ {
+  "name": "directed-m3-2",
+  "kind": "M3",
+  "rotors": [
+   "I",
+   "II",
+   "III"
+  ],
+  "rings": [
+   1,
+   1,
+   1
+  ],
+  "positions": [
+   0,
+   3,
+   20
+  ],
+  "reflector": "C",
+  "plugboard": "",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "AAAAAA",
+  "ciphertext": "BFPIDU",
+  "finalDisplay": "BFA"
+ },
+ {
+  "name": "directed-m3-3",
+  "kind": "M3",
+  "rotors": [
+   "I",
+   "II",
+   "III"
+  ],
+  "rings": [
+   4,
+   10,
+   25
+  ],
+  "positions": [
+   0,
+   3,
+   20
+  ],
+  "reflector": "B",
+  "plugboard": "AB CD EF",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "AAAAAA",
+  "ciphertext": "LOVIRI",
+  "finalDisplay": "BFA"
+ },
+ {
+  "name": "directed-m3-4",
+  "kind": "M3",
+  "rotors": [
+   "III",
+   "II",
+   "I"
+  ],
+  "rings": [
+   0,
+   4,
+   21
+  ],
+  "positions": [
+   0,
+   4,
+   21
+  ],
+  "reflector": "C",
+  "plugboard": "",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "AAAAAA",
+  "ciphertext": "VEOFOI",
+  "finalDisplay": "BFB"
+ },
+ {
+  "name": "directed-m3-5",
+  "kind": "M3",
+  "rotors": [
+   "V",
+   "VI",
+   "VII"
+  ],
+  "rings": [
+   2,
+   8,
+   12
+  ],
+  "positions": [
+   14,
+   12,
+   25
+  ],
+  "reflector": "B",
+  "plugboard": "",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "BDZGOWCXLTKS",
+  "ciphertext": "XTOLIHISGHIH",
+  "finalDisplay": "PNL"
+ },
+ {
+  "name": "directed-m3-6",
+  "kind": "M3",
+  "rotors": [
+   "VIII",
+   "VI",
+   "IV"
+  ],
+  "rings": [
+   25,
+   12,
+   0
+  ],
+  "positions": [
+   22,
+   12,
+   17
+  ],
+  "reflector": "C",
+  "plugboard": "",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "ENIGMAMEOW",
+  "ciphertext": "KWBHLGNHSG",
+  "finalDisplay": "XNB"
+ },
+ {
+  "name": "directed-m4-1",
+  "kind": "M4",
+  "rotors": [
+   "I",
+   "II",
+   "III"
+  ],
+  "rings": [
+   0,
+   0,
+   0
+  ],
+  "positions": [
+   0,
+   3,
+   20
+  ],
+  "reflector": "B-thin",
+  "plugboard": "AV BS",
+  "greek": "Beta",
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "KRIEGSMARINE",
+  "ciphertext": "NAVBEJDUKTYW",
+  "finalDisplay": "ABFG"
+ },
+ {
+  "name": "directed-m4-2",
+  "kind": "M4",
+  "rotors": [
+   "I",
+   "II",
+   "III"
+  ],
+  "rings": [
+   1,
+   1,
+   1
+  ],
+  "positions": [
+   0,
+   3,
+   20
+  ],
+  "reflector": "C-thin",
+  "plugboard": "AV BS",
+  "greek": "Gamma",
+  "greekRing": 5,
+  "greekPosition": 13,
+  "plaintext": "KRIEGSMARINE",
+  "ciphertext": "ZQFOJEJBONVC",
+  "finalDisplay": "NBFG"
+ },
+ {
+  "name": "directed-m4-3",
+  "kind": "M4",
+  "rotors": [
+   "I",
+   "II",
+   "III"
+  ],
+  "rings": [
+   1,
+   4,
+   21
+  ],
+  "positions": [
+   0,
+   4,
+   21
+  ],
+  "reflector": "B-thin",
+  "plugboard": "AV BS",
+  "greek": "Beta",
+  "greekRing": 25,
+  "greekPosition": 7,
+  "plaintext": "KRIEGSMARINE",
+  "ciphertext": "GNJHCUORTWED",
+  "finalDisplay": "HBFH"
+ },
+ {
+  "name": "random-m3-01",
+  "kind": "M3",
+  "rotors": [
+   "I",
+   "V",
+   "IV"
+  ],
+  "rings": [
+   15,
+   7,
+   18
+  ],
+  "positions": [
+   11,
+   19,
+   21
+  ],
+  "reflector": "B",
+  "plugboard": "",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "QLUYZKHETECBYGWRZENYBQZCRCYIHOIIDSFRZAIBRSXHPTME",
+  "ciphertext": "FUMIPFCPIZQHZRMERAVUJRSTEHUGZBJYUKEWQESTCRKLWXBX",
+  "finalDisplay": "LVR"
+ },
+ {
+  "name": "random-m4-01",
+  "kind": "M4",
+  "rotors": [
+   "VI",
+   "IV",
+   "III"
+  ],
+  "rings": [
+   12,
+   21,
+   14
+  ],
+  "positions": [
+   10,
+   17,
+   3
+  ],
+  "reflector": "B-thin",
+  "plugboard": "",
+  "greek": "Gamma",
+  "greekRing": 18,
+  "greekPosition": 3,
+  "plaintext": "PMRRWAGVZDKUZWMTYEUYOOSEDWYIEYWNSZMADJRDKKVPZJEYESWZAVSNQ",
+  "ciphertext": "JKEBFRNZXYEENKHCATMQXZNDJHGSPJFSNPHUTILVTSKLMQRHCCCPKEPUA",
+  "finalDisplay": "DKTI"
+ },
+ {
+  "name": "random-m3-02",
+  "kind": "M3",
+  "rotors": [
+   "V",
+   "VII",
+   "I"
+  ],
+  "rings": [
+   18,
+   8,
+   23
+  ],
+  "positions": [
+   2,
+   3,
+   15
+  ],
+  "reflector": "B",
+  "plugboard": "",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "KSIAAPWGEEKAODTAJSLLXWGUYLGZJMPOSDCYAWPKXIFQCTGYQBLSWQC",
+  "ciphertext": "LKDFPGOYSOJIXRAXWAVIMDFTIPLMIQLXWVVGKRHUIVWUDYSEVRDEAFK",
+  "finalDisplay": "CGS"
+ },
+ {
+  "name": "random-m4-02",
+  "kind": "M4",
+  "rotors": [
+   "VI",
+   "VIII",
+   "V"
+  ],
+  "rings": [
+   6,
+   6,
+   25
+  ],
+  "positions": [
+   7,
+   21,
+   7
+  ],
+  "reflector": "C-thin",
+  "plugboard": "",
+  "greek": "Gamma",
+  "greekRing": 14,
+  "greekPosition": 9,
+  "plaintext": "LDRDZBCNIEGCNIIKAYLPMISAGDTEXSHYJUBM",
+  "ciphertext": "ACNJDVLLFSAXQUEWDONMPDLVPFZTLOYFQGDD",
+  "finalDisplay": "JHWR"
+ },
+ {
+  "name": "random-m3-03",
+  "kind": "M3",
+  "rotors": [
+   "III",
+   "VII",
+   "VIII"
+  ],
+  "rings": [
+   12,
+   0,
+   14
+  ],
+  "positions": [
+   24,
+   21,
+   1
+  ],
+  "reflector": "C",
+  "plugboard": "",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "RUXEWNNPMCXWMKYHHFTEMRRSWAYHKPXCJTVTSIIX",
+  "ciphertext": "IHIJPMOWIWZAWGHKCXKYDCSLLBPKACPUBQZDCGQO",
+  "finalDisplay": "YYP"
+ },
+ {
+  "name": "random-m4-03",
+  "kind": "M4",
+  "rotors": [
+   "IV",
+   "I",
+   "VII"
+  ],
+  "rings": [
+   13,
+   17,
+   5
+  ],
+  "positions": [
+   18,
+   17,
+   4
+  ],
+  "reflector": "B-thin",
+  "plugboard": "ZJ RU DW",
+  "greek": "Beta",
+  "greekRing": 13,
+  "greekPosition": 20,
+  "plaintext": "FKCMDQBOUAJERMUZGRQORXSGVGIZPLQKRSOJ",
+  "ciphertext": "VEXBPBQXGPNFJJFWJULNJGOJTUHTWCEXZOET",
+  "finalDisplay": "USUO"
+ },
+ {
+  "name": "random-m3-04",
+  "kind": "M3",
+  "rotors": [
+   "V",
+   "I",
+   "IV"
+  ],
+  "rings": [
+   9,
+   5,
+   8
+  ],
+  "positions": [
+   5,
+   18,
+   17
+  ],
+  "reflector": "C",
+  "plugboard": "MR OA TI YV NC UG LK PB ZD JE",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "YIOAJZUOKEXWWFCCYREFPARVLERPIJJSPPQKRSNVDRFCUKJK",
+  "ciphertext": "BLGHPVVQEJBQZOMWHNTHDOWEHWDLVFBRGYNGABRHRNXZDIMU",
+  "finalDisplay": "FUN"
+ },
+ {
+  "name": "random-m4-04",
+  "kind": "M4",
+  "rotors": [
+   "V",
+   "IV",
+   "VI"
+  ],
+  "rings": [
+   5,
+   2,
+   4
+  ],
+  "positions": [
+   22,
+   1,
+   8
+  ],
+  "reflector": "C-thin",
+  "plugboard": "",
+  "greek": "Beta",
+  "greekRing": 14,
+  "greekPosition": 2,
+  "plaintext": "XAYGUHHODCEKRGSSRREOYZKIPHQXTNFIPK",
+  "ciphertext": "VDBVAUUHTGYQZNLPNXURKVSLDTTIOGHBUD",
+  "finalDisplay": "CWEQ"
+ },
+ {
+  "name": "random-m3-05",
+  "kind": "M3",
+  "rotors": [
+   "V",
+   "IV",
+   "VIII"
+  ],
+  "rings": [
+   4,
+   11,
+   18
+  ],
+  "positions": [
+   5,
+   10,
+   25
+  ],
+  "reflector": "C",
+  "plugboard": "AL FV QT NO CE IX KZ SG JP WM",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "TIZFWSJSSKRJFASKOYBKTYGOLRCGCUUFVQTUFJFHGABHNPXDGBAHCWBW",
+  "ciphertext": "UEFBSMKDGPSZSEEZIIMSYCCAHBZPDEYAELBLUZSLDPPKOFNHVHZXZIPA",
+  "finalDisplay": "FPD"
+ },
+ {
+  "name": "random-m4-05",
+  "kind": "M4",
+  "rotors": [
+   "VIII",
+   "II",
+   "V"
+  ],
+  "rings": [
+   16,
+   19,
+   18
+  ],
+  "positions": [
+   7,
+   9,
+   20
+  ],
+  "reflector": "B-thin",
+  "plugboard": "SJ OA YG NT EK CM",
+  "greek": "Gamma",
+  "greekRing": 15,
+  "greekPosition": 10,
+  "plaintext": "BFXWJASAUXJWIKDUPOFMBHREDEPRZCGINZWPBXRRPPIQODLNFCFVREUSTR",
+  "ciphertext": "NNZUCFTYANTHTJKGHVYRMUDUUDWYIXCORDEXLKHBAGSZFNBAHLLKBDNZDW",
+  "finalDisplay": "KHMA"
+ },
+ {
+  "name": "random-m3-06",
+  "kind": "M3",
+  "rotors": [
+   "VI",
+   "VIII",
+   "V"
+  ],
+  "rings": [
+   0,
+   6,
+   2
+  ],
+  "positions": [
+   11,
+   4,
+   15
+  ],
+  "reflector": "C",
+  "plugboard": "HX MU BV RC OP FZ",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "PIDIFDMOTGIOCNWRXFSOOOAZIDMJOCVOSISBCIOISZTHFLJWZTWAELVPBMDK",
+  "ciphertext": "IHJHIPTFFHDYYFYGWLFKCKLIWJJYBELRPMUDPWRRISLPKWFYPEYWUACXLAXC",
+  "finalDisplay": "LGX"
+ },
+ {
+  "name": "random-m4-06",
+  "kind": "M4",
+  "rotors": [
+   "III",
+   "V",
+   "VII"
+  ],
+  "rings": [
+   3,
+   15,
+   17
+  ],
+  "positions": [
+   15,
+   21,
+   2
+  ],
+  "reflector": "C-thin",
+  "plugboard": "AY LT WV GK QU MF",
+  "greek": "Gamma",
+  "greekRing": 22,
+  "greekPosition": 14,
+  "plaintext": "ERIOVBBJHNEWVMATTUFGXJQHOHUBREL",
+  "ciphertext": "MESDZHIERTOTUSHGPFOTGYAWKEFSJBB",
+  "finalDisplay": "OPXH"
+ },
+ {
+  "name": "random-m3-07",
+  "kind": "M3",
+  "rotors": [
+   "VI",
+   "V",
+   "VII"
+  ],
+  "rings": [
+   15,
+   3,
+   24
+  ],
+  "positions": [
+   23,
+   6,
+   22
+  ],
+  "reflector": "B",
+  "plugboard": "IB NR SF VW PG CH",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "JAVSTQYVFCSUFDTNCDFKDJWBFZGYZULEFTPVNXR",
+  "ciphertext": "VGQFXUWHMFBCNFRATKONBOMTBWMXRKJUHMMTONA",
+  "finalDisplay": "XJJ"
+ },
+ {
+  "name": "random-m4-07",
+  "kind": "M4",
+  "rotors": [
+   "VIII",
+   "III",
+   "V"
+  ],
+  "rings": [
+   25,
+   8,
+   3
+  ],
+  "positions": [
+   13,
+   25,
+   21
+  ],
+  "reflector": "B-thin",
+  "plugboard": "YI ZM GS LF TK PV CJ EQ RX BN",
+  "greek": "Gamma",
+  "greekRing": 11,
+  "greekPosition": 9,
+  "plaintext": "KZTRWWYTRXLSXSPTHKHYVGSADT",
+  "ciphertext": "GCJASCGEJIEATPMGANXVWFDZQJ",
+  "finalDisplay": "JNAV"
+ },
+ {
+  "name": "random-m3-08",
+  "kind": "M3",
+  "rotors": [
+   "V",
+   "VIII",
+   "IV"
+  ],
+  "rings": [
+   9,
+   25,
+   12
+  ],
+  "positions": [
+   19,
+   8,
+   6
+  ],
+  "reflector": "C",
+  "plugboard": "RE HG IC OJ BU QF WZ KD NP MX",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "CSZIIVQYMEQSDJAWMWRSUOFBQOMBCLEBOLMIRSMNFMTBLBOGX",
+  "ciphertext": "ODUKFOBSTPTABBQFITYQSXLAPYYTBNGIGWQHFOSBSBUQRCGTM",
+  "finalDisplay": "TKD"
+ },
+ {
+  "name": "random-m4-08",
+  "kind": "M4",
+  "rotors": [
+   "V",
+   "I",
+   "IV"
+  ],
+  "rings": [
+   17,
+   22,
+   13
+  ],
+  "positions": [
+   19,
+   4,
+   1
+  ],
+  "reflector": "C-thin",
+  "plugboard": "YU KH RW ND SI GZ TJ FB XA LE",
+  "greek": "Gamma",
+  "greekRing": 14,
+  "greekPosition": 11,
+  "plaintext": "TCXSIXSXRKQSNMZELNAUDNTUCZCPCZTXTNBDPUZBMTW",
+  "ciphertext": "GDACSRAUISFFJNEJOGVHTKWZLRAHVOQLQPNMRYSWAMM",
+  "finalDisplay": "LTGS"
+ },
+ {
+  "name": "random-m3-09",
+  "kind": "M3",
+  "rotors": [
+   "V",
+   "II",
+   "VIII"
+  ],
+  "rings": [
+   24,
+   2,
+   5
+  ],
+  "positions": [
+   15,
+   8,
+   0
+  ],
+  "reflector": "B",
+  "plugboard": "MH LT CK NA PS JB",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "LMILJNHYLTCJNPQLASTVMEWKNURGHCRIWORVHOCUTZPKJDPWAQSCHTVTYFWWUFG",
+  "ciphertext": "TCHBDTBRRJVMBXUZRLOSRMEIMGMEKECTTBWZNYDASIVSXGMXTMZJORJIUPXEGPC",
+  "finalDisplay": "PML"
+ },
+ {
+  "name": "random-m4-09",
+  "kind": "M4",
+  "rotors": [
+   "VI",
+   "II",
+   "III"
+  ],
+  "rings": [
+   3,
+   16,
+   10
+  ],
+  "positions": [
+   11,
+   20,
+   4
+  ],
+  "reflector": "B-thin",
+  "plugboard": "UM IC XQ",
+  "greek": "Gamma",
+  "greekRing": 16,
+  "greekPosition": 24,
+  "plaintext": "MYOWJXIAZPVBQJGOHXDNPCQEJXCZZWGDPTMZRSXKUQEWYJGJKBUCDRPPNZZKIHK",
+  "ciphertext": "CRDFVDJKDXARLEQCEEGANTZRFIIIHNSCWGKLIFALVMSXJCUNUMEQZATLMKFWRIF",
+  "finalDisplay": "YLWP"
+ },
+ {
+  "name": "random-m3-10",
+  "kind": "M3",
+  "rotors": [
+   "IV",
+   "II",
+   "VII"
+  ],
+  "rings": [
+   9,
+   1,
+   3
+  ],
+  "positions": [
+   3,
+   11,
+   13
+  ],
+  "reflector": "B",
+  "plugboard": "",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "NWZDXIPFFRTBNJPQVPFYPMUFAMGHXJGDEZFKC",
+  "ciphertext": "UTQSVLFHYPNAWRBXXHMQWEMNJTIVQSDYSFAEG",
+  "finalDisplay": "DNY"
+ },
+ {
+  "name": "random-m4-10",
+  "kind": "M4",
+  "rotors": [
+   "I",
+   "VII",
+   "VIII"
+  ],
+  "rings": [
+   17,
+   20,
+   20
+  ],
+  "positions": [
+   2,
+   10,
+   19
+  ],
+  "reflector": "C-thin",
+  "plugboard": "BD AX VZ KF UI WJ",
+  "greek": "Beta",
+  "greekRing": 6,
+  "greekPosition": 5,
+  "plaintext": "FUFNEMPPMEGZGPDEKOLOAANPRIQFZQJTGKWJTTTVSLYWNZCNOAAZTVZGIPCW",
+  "ciphertext": "WAHXYAJJCXALMRUWLTPSNXZSIZUPEHDMDZTLOLJCKSHXHVRJIBUFWGLFHIYA",
+  "finalDisplay": "FDQB"
+ },
+ {
+  "name": "random-m3-11",
+  "kind": "M3",
+  "rotors": [
+   "III",
+   "II",
+   "I"
+  ],
+  "rings": [
+   11,
+   20,
+   6
+  ],
+  "positions": [
+   23,
+   12,
+   4
+  ],
+  "reflector": "C",
+  "plugboard": "VS FI ZD",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "MOTXJFYPJRKLIRXVHOCYCAWEKGMTCINRIYUFEM",
+  "ciphertext": "IVCHPWOGNILODVSHFQFORCRRQNNRRAPEYRAQRC",
+  "finalDisplay": "XNQ"
+ },
+ {
+  "name": "random-m4-11",
+  "kind": "M4",
+  "rotors": [
+   "I",
+   "VIII",
+   "II"
+  ],
+  "rings": [
+   19,
+   18,
+   7
+  ],
+  "positions": [
+   20,
+   7,
+   12
+  ],
+  "reflector": "B-thin",
+  "plugboard": "",
+  "greek": "Beta",
+  "greekRing": 11,
+  "greekPosition": 8,
+  "plaintext": "QQYOHXJCTGOLKTAALDAIQOREPWYMZQLKDENJNHLUOTTBRZZABCXGBGRIEBU",
+  "ciphertext": "EAUFFNIYCOWQMDIQSEFMOBSZHNGLNXHBJXYSREDKICCLQKYHTVQCXAIUIFW",
+  "finalDisplay": "IUJT"
+ },
+ {
+  "name": "random-m3-12",
+  "kind": "M3",
+  "rotors": [
+   "II",
+   "I",
+   "VI"
+  ],
+  "rings": [
+   6,
+   13,
+   3
+  ],
+  "positions": [
+   18,
+   16,
+   14
+  ],
+  "reflector": "C",
+  "plugboard": "",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "XXKWDKIXNGGZXZHBHQVHKUETZTENOHVLLYRZSIXSNGKVMUSWG",
+  "ciphertext": "OPBTUSWCFPIRNWSJTAUGDVOPOVTHYRTMGRPOYTGLQSJGCVTRY",
+  "finalDisplay": "TUL"
+ },
+ {
+  "name": "random-m4-12",
+  "kind": "M4",
+  "rotors": [
+   "VII",
+   "I",
+   "VIII"
+  ],
+  "rings": [
+   7,
+   5,
+   15
+  ],
+  "positions": [
+   10,
+   22,
+   2
+  ],
+  "reflector": "C-thin",
+  "plugboard": "MI GZ BU XV CW QD",
+  "greek": "Gamma",
+  "greekRing": 20,
+  "greekPosition": 2,
+  "plaintext": "PPTBVMPEMRDDONVNDPSXDAOTWVAKRKQQKNWRZRANWECYAKHSDUUXUDNNRSK",
+  "ciphertext": "NBKEKQSAWMTEFYEMZUXKAZKSAIZLESFPZPDIRLVVGFQBUTVXQAAVIQOLIZG",
+  "finalDisplay": "CKAJ"
+ },
+ {
+  "name": "random-m3-13",
+  "kind": "M3",
+  "rotors": [
+   "I",
+   "V",
+   "VII"
+  ],
+  "rings": [
+   9,
+   15,
+   9
+  ],
+  "positions": [
+   5,
+   18,
+   25
+  ],
+  "reflector": "B",
+  "plugboard": "",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "WTPVIINJNWUIKXBSMWXHCFGABIMUTDCQDZT",
+  "ciphertext": "JBOUFNIWDGCOVOQJBEUOYORTXJKVJETUSRS",
+  "finalDisplay": "FVI"
+ },
+ {
+  "name": "random-m4-13",
+  "kind": "M4",
+  "rotors": [
+   "VI",
+   "III",
+   "IV"
+  ],
+  "rings": [
+   21,
+   4,
+   3
+  ],
+  "positions": [
+   5,
+   13,
+   19
+  ],
+  "reflector": "B-thin",
+  "plugboard": "HG OE RZ QJ LK UN",
+  "greek": "Gamma",
+  "greekRing": 19,
+  "greekPosition": 2,
+  "plaintext": "BERDKGEOLLYLTUDHTUDWWQNVVOYVMPYVGMZSUYBCVHO",
+  "ciphertext": "ZHCWZETIWHEQWBQSPQTTCOMYRYZLOMPCHSYTIPPTOKS",
+  "finalDisplay": "CFPK"
+ },
+ {
+  "name": "random-m3-14",
+  "kind": "M3",
+  "rotors": [
+   "VIII",
+   "IV",
+   "VII"
+  ],
+  "rings": [
+   12,
+   25,
+   0
+  ],
+  "positions": [
+   0,
+   7,
+   22
+  ],
+  "reflector": "B",
+  "plugboard": "",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "FTBQMRDOQVOJBUYDOQREWQJAZZCJUZEOPXFXATEDKEXCBQBSCOQ",
+  "ciphertext": "WNUPTHGHLLPSGPQBTCEKGZHWYUZUGFAIFSYZIEZBVASFNKUWHMB",
+  "finalDisplay": "BMV"
+ },
+ {
+  "name": "random-m4-14",
+  "kind": "M4",
+  "rotors": [
+   "III",
+   "IV",
+   "II"
+  ],
+  "rings": [
+   2,
+   17,
+   11
+  ],
+  "positions": [
+   22,
+   13,
+   20
+  ],
+  "reflector": "C-thin",
+  "plugboard": "ZW VO HD EP RM UF",
+  "greek": "Beta",
+  "greekRing": 11,
+  "greekPosition": 16,
+  "plaintext": "FKKQFNDDFYKUHVWSISWKOTAYKXSNBPIACNAG",
+  "ciphertext": "HIZVYRPCLPBVYPSGPJINNJFQAGFGLKVDSUMA",
+  "finalDisplay": "QWOE"
+ },
+ {
+  "name": "random-m3-15",
+  "kind": "M3",
+  "rotors": [
+   "IV",
+   "VI",
+   "I"
+  ],
+  "rings": [
+   24,
+   18,
+   11
+  ],
+  "positions": [
+   22,
+   1,
+   23
+  ],
+  "reflector": "C",
+  "plugboard": "PZ MG BV",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "XSYHBSAGOIHJIQNJLUWENZLRQTJTSZFENOKAKBYJNBVOMMNPZEFJLZCSBZH",
+  "ciphertext": "EVEETZOSBXZOLNZFTFPWSPNPXZHVCGQCPZOUGJIVJWPTNSVSHWMFNSKLRPL",
+  "finalDisplay": "WDE"
+ },
+ {
+  "name": "random-m4-15",
+  "kind": "M4",
+  "rotors": [
+   "VI",
+   "I",
+   "VII"
+  ],
+  "rings": [
+   23,
+   7,
+   4
+  ],
+  "positions": [
+   2,
+   19,
+   18
+  ],
+  "reflector": "B-thin",
+  "plugboard": "YX WA FT LQ ID HJ OE MK NS VU",
+  "greek": "Gamma",
+  "greekRing": 18,
+  "greekPosition": 14,
+  "plaintext": "MCPXHIKUVVKOXJDBCXTLLDSA",
+  "ciphertext": "PUKTCTZBAWAZTNZKZLNAOIBK",
+  "finalDisplay": "OCVQ"
+ },
+ {
+  "name": "random-m3-16",
+  "kind": "M3",
+  "rotors": [
+   "IV",
+   "III",
+   "V"
+  ],
+  "rings": [
+   4,
+   7,
+   19
+  ],
+  "positions": [
+   3,
+   7,
+   7
+  ],
+  "reflector": "C",
+  "plugboard": "VU AK EB",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "WFNRHWTEJFKQSJKLHXOYTVQTBSVVGPHHBMWRCYWTGSZGEICIFQTAWMHKZEQW",
+  "ciphertext": "IIFYIXUAKDMAGYHSTTVLLKOWTGPAVAOXGHCVUWZHRFPEYYLESYLYGPCJHIMQ",
+  "finalDisplay": "DJP"
+ },
+ {
+  "name": "random-m4-16",
+  "kind": "M4",
+  "rotors": [
+   "VI",
+   "IV",
+   "III"
+  ],
+  "rings": [
+   9,
+   17,
+   4
+  ],
+  "positions": [
+   15,
+   15,
+   23
+  ],
+  "reflector": "C-thin",
+  "plugboard": "ED VM XL",
+  "greek": "Gamma",
+  "greekRing": 21,
+  "greekPosition": 8,
+  "plaintext": "TWFRJVHFBKIGEYPHCEBKZVLXRRJMXNBLQUKQFRVNYAEZ",
+  "ciphertext": "LXOSHRPPUQXKDKUEPMLPBDEPWWLPBQQFKBSCTDXXXGUN",
+  "finalDisplay": "IPQP"
+ },
+ {
+  "name": "random-m3-17",
+  "kind": "M3",
+  "rotors": [
+   "III",
+   "V",
+   "VIII"
+  ],
+  "rings": [
+   0,
+   2,
+   0
+  ],
+  "positions": [
+   4,
+   11,
+   16
+  ],
+  "reflector": "B",
+  "plugboard": "",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "KTWGIODGDZNWEWJRHCJCARAZGOSPVOFCGHNFU",
+  "ciphertext": "ECBDNKGZMEWDJLEURRZEDOVEFBEHDKWYKFIZN",
+  "finalDisplay": "EOB"
+ },
+ {
+  "name": "random-m4-17",
+  "kind": "M4",
+  "rotors": [
+   "VIII",
+   "VII",
+   "I"
+  ],
+  "rings": [
+   25,
+   21,
+   10
+  ],
+  "positions": [
+   12,
+   16,
+   22
+  ],
+  "reflector": "B-thin",
+  "plugboard": "EH ZV GA",
+  "greek": "Beta",
+  "greekRing": 16,
+  "greekPosition": 8,
+  "plaintext": "ECPHYIFLFXRCKUCJIQFIAQTPPKVURWYSOEWNLRAZDARXUAE",
+  "ciphertext": "PDKYUNQBBIBRSIRDGKOUYLUVLSKEMIKNIQAWCBMFKQOYGWB",
+  "finalDisplay": "IMSR"
+ },
+ {
+  "name": "random-m3-18",
+  "kind": "M3",
+  "rotors": [
+   "III",
+   "IV",
+   "II"
+  ],
+  "rings": [
+   23,
+   23,
+   21
+  ],
+  "positions": [
+   23,
+   0,
+   20
+  ],
+  "reflector": "C",
+  "plugboard": "WZ XL JQ",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "UYGWKGKLKBLETYCVKVVORWXUQWDWDZINPPYSMBLRKXVIMQYVYIOQJRZSGIMTJ",
+  "ciphertext": "VDOQSZZGCKIXCMWFGZYNPTMKLCUAOGMHYYONDWBLEFNRKRKEIXEAIJPXQMQVP",
+  "finalDisplay": "XCD"
+ },
+ {
+  "name": "random-m4-18",
+  "kind": "M4",
+  "rotors": [
+   "V",
+   "VI",
+   "II"
+  ],
+  "rings": [
+   3,
+   2,
+   3
+  ],
+  "positions": [
+   4,
+   4,
+   11
+  ],
+  "reflector": "C-thin",
+  "plugboard": "IZ YB RE QS CT OD LF HV AN UX",
+  "greek": "Beta",
+  "greekRing": 4,
+  "greekPosition": 17,
+  "plaintext": "NOEHWQMADWIMSPQSEJHUKLOVUHRK",
+  "ciphertext": "RAMKLIDXXYXCGNOLHPRTCTZWIABN",
+  "finalDisplay": "REFN"
+ },
+ {
+  "name": "random-m3-19",
+  "kind": "M3",
+  "rotors": [
+   "VII",
+   "II",
+   "IV"
+  ],
+  "rings": [
+   12,
+   25,
+   6
+  ],
+  "positions": [
+   2,
+   2,
+   20
+  ],
+  "reflector": "C",
+  "plugboard": "GW HE PD IM JU AX",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "KPBWTUUZIWJTVMHPWSEDGQSYYYLTEGXCJXPRRMDCANNWMIELWRNVBWFAPRAK",
+  "ciphertext": "VRDILRBNRBTWPYKNXARKZWEIRACWPAIWZKGCZIYUCTRXKCHZITQTPLTQXSKV",
+  "finalDisplay": "DFC"
+ },
+ {
+  "name": "random-m4-19",
+  "kind": "M4",
+  "rotors": [
+   "VII",
+   "II",
+   "V"
+  ],
+  "rings": [
+   2,
+   3,
+   0
+  ],
+  "positions": [
+   14,
+   1,
+   6
+  ],
+  "reflector": "B-thin",
+  "plugboard": "JR EZ OC",
+  "greek": "Gamma",
+  "greekRing": 19,
+  "greekPosition": 10,
+  "plaintext": "YHAPIZDTKIHQHBDGAEVEBGWZHFHWBNRILGKJSBYTYBSLMYFQU",
+  "ciphertext": "CKXSXRMUQCDMUVWBKHOTSCFEJEYIXJGAAAVZOROFIVEYJFZMI",
+  "finalDisplay": "KODD"
+ },
+ {
+  "name": "random-m3-20",
+  "kind": "M3",
+  "rotors": [
+   "II",
+   "V",
+   "I"
+  ],
+  "rings": [
+   14,
+   21,
+   15
+  ],
+  "positions": [
+   13,
+   18,
+   10
+  ],
+  "reflector": "B",
+  "plugboard": "FK MP OG",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "JJTXMEKBXWIHHTDIFSAJDLMFXODPTGNNHFJZIMCZMRWZUMHILCJCGQXRJUAU",
+  "ciphertext": "VOULQBMPPPLGOITALYIUMMETTZJTFJQMORDCPFTNBGSRYDWMFDATBIAVZVLB",
+  "finalDisplay": "NVS"
+ },
+ {
+  "name": "random-m4-20",
+  "kind": "M4",
+  "rotors": [
+   "IV",
+   "V",
+   "VII"
+  ],
+  "rings": [
+   24,
+   14,
+   16
+  ],
+  "positions": [
+   17,
+   5,
+   24
+  ],
+  "reflector": "C-thin",
+  "plugboard": "IH BK DL",
+  "greek": "Beta",
+  "greekRing": 6,
+  "greekPosition": 16,
+  "plaintext": "JPRRPIVRSCIGXQEYBKRCVKJXSHCGQXLPIVGXFSMQCVZOVZQRDFRKHV",
+  "ciphertext": "HVVKWXTDZAHPVPXTYFGYIYBOYOESVJWJTCMGVUSBADXHSAGKVMJZNA",
+  "finalDisplay": "QRKA"
+ },
+ {
+  "name": "random-m3-21",
+  "kind": "M3",
+  "rotors": [
+   "I",
+   "IV",
+   "VII"
+  ],
+  "rings": [
+   18,
+   19,
+   2
+  ],
+  "positions": [
+   3,
+   17,
+   7
+  ],
+  "reflector": "B",
+  "plugboard": "EF ZT SV CX WL BR IY KN UH GJ",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "RWCDFUFEYNRWTGKNRNBFXLRTPBY",
+  "ciphertext": "XCKBBBBQPRBVVJUVTDCISULZVTJ",
+  "finalDisplay": "DTI"
+ },
+ {
+  "name": "random-m4-21",
+  "kind": "M4",
+  "rotors": [
+   "VI",
+   "VIII",
+   "IV"
+  ],
+  "rings": [
+   19,
+   22,
+   3
+  ],
+  "positions": [
+   10,
+   20,
+   17
+  ],
+  "reflector": "B-thin",
+  "plugboard": "",
+  "greek": "Gamma",
+  "greekRing": 19,
+  "greekPosition": 21,
+  "plaintext": "EEJXPVVOUIWYGCLMYUEGNRUXNLYAKQYZMULKFDKLXECUFJQODZSDABRXRSKJ",
+  "ciphertext": "VLZRBLSIYUZQOGOXGZMQQUWHFYWMSOLPAABUVHTSTHMPIVWJCWTAKLDNHTWO",
+  "finalDisplay": "VKWZ"
+ },
+ {
+  "name": "random-m3-22",
+  "kind": "M3",
+  "rotors": [
+   "VIII",
+   "III",
+   "II"
+  ],
+  "rings": [
+   21,
+   12,
+   8
+  ],
+  "positions": [
+   10,
+   14,
+   12
+  ],
+  "reflector": "B",
+  "plugboard": "WQ BT XR YV NS KL",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "KUMEZQBCPYGCPUEBHITBUSGOQOJRBJGRKAMTOGNEOKCYVDJEYRKFWJAJ",
+  "ciphertext": "FTRHBBZTFDEIEITZRZNUWUPUHILIFFMCAJXNQKKSWOEJBBIHCMIZMKTU",
+  "finalDisplay": "KQQ"
+ },
+ {
+  "name": "random-m4-22",
+  "kind": "M4",
+  "rotors": [
+   "VII",
+   "I",
+   "II"
+  ],
+  "rings": [
+   7,
+   19,
+   25
+  ],
+  "positions": [
+   9,
+   24,
+   16
+  ],
+  "reflector": "C-thin",
+  "plugboard": "",
+  "greek": "Beta",
+  "greekRing": 8,
+  "greekPosition": 9,
+  "plaintext": "FRNSDQVNKGEAVLYMKEMNJEPFRQUCLDIESDGNVXVHFSZACASQINTYLSAL",
+  "ciphertext": "BYSRPKEYFEJJNOEBYXIHUJEAIFYDOYPSIJBHFACTVLKIZCDJMLJFCGYH",
+  "finalDisplay": "JJAU"
+ },
+ {
+  "name": "random-m3-23",
+  "kind": "M3",
+  "rotors": [
+   "VI",
+   "VII",
+   "V"
+  ],
+  "rings": [
+   16,
+   7,
+   3
+  ],
+  "positions": [
+   13,
+   21,
+   4
+  ],
+  "reflector": "C",
+  "plugboard": "YJ KH NQ IC WM ZA",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "UAMGWZOZNHFULGIKUMNQWONUPTHZFDGDOAVU",
+  "ciphertext": "DEJLQNTYXSYPYTOFIXPVKLGQEAVYZMNWQFGS",
+  "finalDisplay": "NWO"
+ },
+ {
+  "name": "random-m4-23",
+  "kind": "M4",
+  "rotors": [
+   "VI",
+   "III",
+   "VIII"
+  ],
+  "rings": [
+   10,
+   10,
+   10
+  ],
+  "positions": [
+   1,
+   5,
+   22
+  ],
+  "reflector": "B-thin",
+  "plugboard": "",
+  "greek": "Gamma",
+  "greekRing": 9,
+  "greekPosition": 1,
+  "plaintext": "ATBAGUUWJFGMSAWXTCIGCXLFPYIDDKIOAHVZJW",
+  "ciphertext": "UIPZIIDROPAPUFGCHQMIPVQLMWMLQBSUVEQVWY",
+  "finalDisplay": "BBII"
+ },
+ {
+  "name": "random-m3-24",
+  "kind": "M3",
+  "rotors": [
+   "I",
+   "VII",
+   "IV"
+  ],
+  "rings": [
+   7,
+   3,
+   14
+  ],
+  "positions": [
+   25,
+   25,
+   25
+  ],
+  "reflector": "C",
+  "plugboard": "",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "VUUGSKIPOTJXQBFGMUXCGJFZMOEUMCPDFRIZTFFCTNFUTI",
+  "ciphertext": "IHEBPRVCXNEDHZZVJHEKUPYWNWDXHLXIBIRUABALEYDKAA",
+  "finalDisplay": "ACT"
+ },
+ {
+  "name": "random-m4-24",
+  "kind": "M4",
+  "rotors": [
+   "III",
+   "I",
+   "VIII"
+  ],
+  "rings": [
+   24,
+   4,
+   9
+  ],
+  "positions": [
+   13,
+   4,
+   7
+  ],
+  "reflector": "C-thin",
+  "plugboard": "",
+  "greek": "Gamma",
+  "greekRing": 15,
+  "greekPosition": 9,
+  "plaintext": "YZGKACJBFPFDAZBLFEWCHNXCDECVNJUFUYNBN",
+  "ciphertext": "CUSESPAOANBYTMYFDBLUSUYYFMQELWNNFIORB",
+  "finalDisplay": "JNHS"
+ },
+ {
+  "name": "random-m3-25",
+  "kind": "M3",
+  "rotors": [
+   "III",
+   "VI",
+   "VIII"
+  ],
+  "rings": [
+   10,
+   0,
+   25
+  ],
+  "positions": [
+   16,
+   14,
+   9
+  ],
+  "reflector": "C",
+  "plugboard": "",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "GHUMNKQXFVXAKBZBPJRYUIYAGIGATYNXXSXFCOHDPMHADRLLYBFZYKVNO",
+  "ciphertext": "YMAAEPODGNJEYNRELYUVQBTHZUSWIMJGKMOLOUYFNAQDCKFABSUSZMHCM",
+  "finalDisplay": "QTO"
+ },
+ {
+  "name": "random-m4-25",
+  "kind": "M4",
+  "rotors": [
+   "VI",
+   "VII",
+   "III"
+  ],
+  "rings": [
+   14,
+   8,
+   21
+  ],
+  "positions": [
+   23,
+   18,
+   22
+  ],
+  "reflector": "B-thin",
+  "plugboard": "",
+  "greek": "Gamma",
+  "greekRing": 1,
+  "greekPosition": 10,
+  "plaintext": "DELRXGVTHFARRHZPMRFBJGUIJALKQWYYPGVXIYGP",
+  "ciphertext": "KLKZLOPMSLQLWWKLEXCHXUTUNJHAKBHBNQRRSIKW",
+  "finalDisplay": "KXTK"
+ },
+ {
+  "name": "random-m3-26",
+  "kind": "M3",
+  "rotors": [
+   "IV",
+   "VII",
+   "I"
+  ],
+  "rings": [
+   8,
+   25,
+   21
+  ],
+  "positions": [
+   3,
+   4,
+   15
+  ],
+  "reflector": "C",
+  "plugboard": "XP QH IY ZE WF SR",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "CYYJMWGCFEWEWNVBDEHFFLUOGMUQST",
+  "ciphertext": "TEVKAMJOUVSSPDTTXVOMIZAAEEGXDX",
+  "finalDisplay": "DGT"
+ },
+ {
+  "name": "random-m4-26",
+  "kind": "M4",
+  "rotors": [
+   "IV",
+   "VII",
+   "VIII"
+  ],
+  "rings": [
+   20,
+   15,
+   19
+  ],
+  "positions": [
+   2,
+   10,
+   19
+  ],
+  "reflector": "C-thin",
+  "plugboard": "TB RK JD",
+  "greek": "Beta",
+  "greekRing": 14,
+  "greekPosition": 24,
+  "plaintext": "IYLGCTKFGRCCAEPZHILUOHSTTHH",
+  "ciphertext": "TFXFZXPSVJIBHBYSEXKGRBJONSI",
+  "finalDisplay": "YDNU"
+ },
+ {
+  "name": "random-m3-27",
+  "kind": "M3",
+  "rotors": [
+   "VI",
+   "II",
+   "VIII"
+  ],
+  "rings": [
+   13,
+   2,
+   3
+  ],
+  "positions": [
+   17,
+   14,
+   17
+  ],
+  "reflector": "C",
+  "plugboard": "YM VN QG SW PK ID",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "KKKEAUIXKLDNMBQGSMMZVJEWXGJDQTQKXBHBNSKKQLZ",
+  "ciphertext": "WTGPXLHSFQCTLJVBUKXCOODQBJXXTWAXQWPQHOMQYDD",
+  "finalDisplay": "RRI"
+ },
+ {
+  "name": "random-m4-27",
+  "kind": "M4",
+  "rotors": [
+   "II",
+   "VII",
+   "I"
+  ],
+  "rings": [
+   13,
+   16,
+   3
+  ],
+  "positions": [
+   5,
+   14,
+   23
+  ],
+  "reflector": "B-thin",
+  "plugboard": "",
+  "greek": "Beta",
+  "greekRing": 0,
+  "greekPosition": 22,
+  "plaintext": "SXROFXCEOBSPFWBFREIIELZXQZGVGMKTJHOZYMMBBLJEUTXXXAONKJNVHCRKETRD",
+  "ciphertext": "XZUUTEVHJXJWRZQUKUERDWFDNOJLDOZHQMVFQDFHHQLWXDECHFMBDUXUYIHORSGC",
+  "finalDisplay": "WFQJ"
+ },
+ {
+  "name": "random-m3-28",
+  "kind": "M3",
+  "rotors": [
+   "V",
+   "VII",
+   "IV"
+  ],
+  "rings": [
+   8,
+   22,
+   15
+  ],
+  "positions": [
+   16,
+   7,
+   20
+  ],
+  "reflector": "C",
+  "plugboard": "OV HI YG TZ EL WX CU KB SF AR",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "JBKQNLPPOKAOPVTDTNHSQWWMHXUKVKWLMIMXFXGPYUSWHSDW",
+  "ciphertext": "MNRBBSAMVMKKZEONYKLOWSDSSIBBMXZTSBAQTSPCXKWKWEJE",
+  "finalDisplay": "QJQ"
+ },
+ {
+  "name": "random-m4-28",
+  "kind": "M4",
+  "rotors": [
+   "I",
+   "VII",
+   "VI"
+  ],
+  "rings": [
+   4,
+   25,
+   2
+  ],
+  "positions": [
+   7,
+   18,
+   14
+  ],
+  "reflector": "C-thin",
+  "plugboard": "",
+  "greek": "Gamma",
+  "greekRing": 3,
+  "greekPosition": 11,
+  "plaintext": "GMZXISLWLIXTHBYVWUTGDZHBFXVBNFJYBPURTTPKOECYAVB",
+  "ciphertext": "FVRKUBKLJBFSZSNNUHIRYKQKNASZCXXWMISURDLLURYHMMR",
+  "finalDisplay": "LHVJ"
+ },
+ {
+  "name": "random-m3-29",
+  "kind": "M3",
+  "rotors": [
+   "III",
+   "V",
+   "IV"
+  ],
+  "rings": [
+   19,
+   24,
+   23
+  ],
+  "positions": [
+   6,
+   13,
+   21
+  ],
+  "reflector": "B",
+  "plugboard": "",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "UCPBXXXLPKTPLRCUPMNHBZTIXLXYYTMITZCN",
+  "ciphertext": "WQFUAIKJRHCNFPXDOYRBCXQQIQBZMGLPZTWR",
+  "finalDisplay": "GOF"
+ },
+ {
+  "name": "random-m4-29",
+  "kind": "M4",
+  "rotors": [
+   "II",
+   "IV",
+   "I"
+  ],
+  "rings": [
+   13,
+   6,
+   22
+  ],
+  "positions": [
+   15,
+   0,
+   7
+  ],
+  "reflector": "B-thin",
+  "plugboard": "YJ ZS WF AK QT VD BP GC LN HX",
+  "greek": "Gamma",
+  "greekRing": 23,
+  "greekPosition": 3,
+  "plaintext": "HCDDKCPFZWKJTKITJJKZSNBZDZDWAFNETGDHDOKAOKIWVQTKEOCFFFU",
+  "ciphertext": "DWFNODKLEKQPNNBGXNWNYDKTKORPKCFOUIMBPZZWINTRFNUASAPXHHH",
+  "finalDisplay": "DPCK"
+ },
+ {
+  "name": "random-m3-30",
+  "kind": "M3",
+  "rotors": [
+   "V",
+   "II",
+   "I"
+  ],
+  "rings": [
+   0,
+   5,
+   5
+  ],
+  "positions": [
+   13,
+   22,
+   24
+  ],
+  "reflector": "B",
+  "plugboard": "",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "NFDEVNHCHQGSOVRLXLIXXJHGGTVBFOIPJORUQYPR",
+  "ciphertext": "HDMQXXNNDKAJTIMCYEDZSVRBVWYUBWMTLJSLJAKB",
+  "finalDisplay": "NXM"
+ },
+ {
+  "name": "random-m4-30",
+  "kind": "M4",
+  "rotors": [
+   "V",
+   "II",
+   "VI"
+  ],
+  "rings": [
+   7,
+   4,
+   16
+  ],
+  "positions": [
+   7,
+   15,
+   16
+  ],
+  "reflector": "C-thin",
+  "plugboard": "",
+  "greek": "Gamma",
+  "greekRing": 11,
+  "greekPosition": 21,
+  "plaintext": "TCPLRWRISNPGTFQZLPONMZEVXGYYYXAB",
+  "ciphertext": "BRAXCUNBMPUNJWFMOHCKFSQTUFHVRPYO",
+  "finalDisplay": "VHRW"
+ },
+ {
+  "name": "random-m3-31",
+  "kind": "M3",
+  "rotors": [
+   "V",
+   "VII",
+   "IV"
+  ],
+  "rings": [
+   15,
+   22,
+   12
+  ],
+  "positions": [
+   20,
+   15,
+   4
+  ],
+  "reflector": "C",
+  "plugboard": "YJ EW PM LV QS GZ NA TX BR IF",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "JJVRBENSULKIHXGGEMLRMUPDOJXS",
+  "ciphertext": "QFBVZBXTCKEFEYQYLKXNEHUFNELL",
+  "finalDisplay": "UQG"
+ },
+ {
+  "name": "random-m4-31",
+  "kind": "M4",
+  "rotors": [
+   "IV",
+   "VIII",
+   "II"
+  ],
+  "rings": [
+   24,
+   1,
+   6
+  ],
+  "positions": [
+   8,
+   15,
+   5
+  ],
+  "reflector": "B-thin",
+  "plugboard": "",
+  "greek": "Gamma",
+  "greekRing": 5,
+  "greekPosition": 13,
+  "plaintext": "FYFTSZEAVSJFYDHOIINTTCUC",
+  "ciphertext": "SDCFACIFHYZVVMMXDALKVWZH",
+  "finalDisplay": "NIPD"
+ },
+ {
+  "name": "random-m3-32",
+  "kind": "M3",
+  "rotors": [
+   "III",
+   "I",
+   "VIII"
+  ],
+  "rings": [
+   25,
+   12,
+   3
+  ],
+  "positions": [
+   4,
+   24,
+   21
+  ],
+  "reflector": "B",
+  "plugboard": "",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "FOPRMFOUNTNHHYHNIWNJBWTUM",
+  "ciphertext": "PMETKADZBJWYJDLXBGVAICLNB",
+  "finalDisplay": "EAU"
+ },
+ {
+  "name": "random-m4-32",
+  "kind": "M4",
+  "rotors": [
+   "II",
+   "III",
+   "VIII"
+  ],
+  "rings": [
+   6,
+   24,
+   24
+  ],
+  "positions": [
+   10,
+   1,
+   1
+  ],
+  "reflector": "C-thin",
+  "plugboard": "",
+  "greek": "Gamma",
+  "greekRing": 6,
+  "greekPosition": 1,
+  "plaintext": "AXUHWNIBBMRHQUAVGKIXYHVIJJQIZTIMQUDRXXAQUMBRZMGFZWD",
+  "ciphertext": "WOWFGHHKUNXJBXNADBCWCPJNAPCYKDSLSIMIGBFLXUHNSOKZSPA",
+  "finalDisplay": "BKFA"
+ },
+ {
+  "name": "random-m3-33",
+  "kind": "M3",
+  "rotors": [
+   "VI",
+   "IV",
+   "VIII"
+  ],
+  "rings": [
+   1,
+   5,
+   17
+  ],
+  "positions": [
+   8,
+   6,
+   12
+  ],
+  "reflector": "B",
+  "plugboard": "",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "EAOGSNABCABBWVMANKVWAQKFXQPVSEMSWXWHHMGKTKLMIHPT",
+  "ciphertext": "GUVVGKFHDUCUNXNJZHXOCVUNMJVIKIVDQAJCZFBELZTVPIQM",
+  "finalDisplay": "JLI"
+ },
+ {
+  "name": "random-m4-33",
+  "kind": "M4",
+  "rotors": [
+   "II",
+   "III",
+   "I"
+  ],
+  "rings": [
+   10,
+   24,
+   13
+  ],
+  "positions": [
+   5,
+   10,
+   9
+  ],
+  "reflector": "B-thin",
+  "plugboard": "",
+  "greek": "Beta",
+  "greekRing": 5,
+  "greekPosition": 23,
+  "plaintext": "NKGEMINGMREFMFDUWPMSQPJZEZCZSZIAZFXECHFPSJLQGPXXRKNTQZNLGAI",
+  "ciphertext": "JBNQFHHQYXMXINZOVRUPHNUGQEGYANSOGGZWBOVWWBGZXQZZVXHYKSXJFME",
+  "finalDisplay": "XFMQ"
+ },
+ {
+  "name": "random-m3-34",
+  "kind": "M3",
+  "rotors": [
+   "III",
+   "I",
+   "VI"
+  ],
+  "rings": [
+   16,
+   18,
+   25
+  ],
+  "positions": [
+   6,
+   25,
+   21
+  ],
+  "reflector": "B",
+  "plugboard": "",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "TTTCPMYXNZERTXZYEFHQSLPUEYJSUEDBPOQFTO",
+  "ciphertext": "WKDDZTNEPTCAKNDJMWFBDCGADJIMOAPWABTWYU",
+  "finalDisplay": "GCH"
+ },
+ {
+  "name": "random-m4-34",
+  "kind": "M4",
+  "rotors": [
+   "III",
+   "V",
+   "VIII"
+  ],
+  "rings": [
+   10,
+   7,
+   6
+  ],
+  "positions": [
+   17,
+   1,
+   20
+  ],
+  "reflector": "C-thin",
+  "plugboard": "",
+  "greek": "Gamma",
+  "greekRing": 3,
+  "greekPosition": 2,
+  "plaintext": "VVNMZWZBQFJOJBZPNRDBOFGJSNVSXCZJAHPFZJKEYFQ",
+  "ciphertext": "RKHXOOAJDIUKCXWLCYEVFZKRNWYDBPGOSRUPCNVTEST",
+  "finalDisplay": "CREL"
+ },
+ {
+  "name": "random-m3-35",
+  "kind": "M3",
+  "rotors": [
+   "I",
+   "IV",
+   "VI"
+  ],
+  "rings": [
+   12,
+   21,
+   7
+  ],
+  "positions": [
+   9,
+   13,
+   17
+  ],
+  "reflector": "C",
+  "plugboard": "TZ OM BK",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "DWYMLSXFCMNAYWAWLESWYUBHJCAXPKOGNB",
+  "ciphertext": "PYPBSQVSIKFPVCKGTOYRQNRDLPEZLEBDEI",
+  "finalDisplay": "JPZ"
+ },
+ {
+  "name": "random-m4-35",
+  "kind": "M4",
+  "rotors": [
+   "VI",
+   "II",
+   "III"
+  ],
+  "rings": [
+   16,
+   16,
+   6
+  ],
+  "positions": [
+   16,
+   22,
+   22
+  ],
+  "reflector": "B-thin",
+  "plugboard": "ZK QD EY LS OU PV GC FB RW TM",
+  "greek": "Beta",
+  "greekRing": 20,
+  "greekPosition": 5,
+  "plaintext": "ZYYDXRDAEJINMQGQZXXLWFXSXBNTGZTDQDPHDJQGBOYFRXJGDQOQUPTUIWAZ",
+  "ciphertext": "WUOJJLQBXSMMJMEEPQCWJROBMTAFBYVOPUQWEZBLVQSWLRFPOUKBZOYQTMLI",
+  "finalDisplay": "FQYE"
+ },
+ {
+  "name": "random-m3-36",
+  "kind": "M3",
+  "rotors": [
+   "I",
+   "IV",
+   "VI"
+  ],
+  "rings": [
+   10,
+   13,
+   5
+  ],
+  "positions": [
+   18,
+   10,
+   9
+  ],
+  "reflector": "C",
+  "plugboard": "AY RG CT",
+  "greek": null,
+  "greekRing": 0,
+  "greekPosition": 0,
+  "plaintext": "ARVFLJJWFQWBZOGCRLPYRDBCMJQLIHNWATYZEJRVETORAD",
+  "ciphertext": "EOCJTGFZSGLGJVPQAFYWJOOBESOUSZHRSBCVOIJKQRFHWB",
+  "finalDisplay": "SOD"
+ },
+ {
+  "name": "random-m4-36",
+  "kind": "M4",
+  "rotors": [
+   "VIII",
+   "II",
+   "III"
+  ],
+  "rings": [
+   6,
+   1,
+   15
+  ],
+  "positions": [
+   25,
+   2,
+   20
+  ],
+  "reflector": "C-thin",
+  "plugboard": "UA OV KD MI HN ER",
+  "greek": "Gamma",
+  "greekRing": 0,
+  "greekPosition": 11,
+  "plaintext": "LZWROFVICBZTPAQPYSQSIRGYNRKHJKNGPSUWKOXCTBAWKRRLTWSEBLVD",
+  "ciphertext": "XUFOXLFDZYNHMRYJSTMEWXTUPYLBPSZOYPSDZEMGHFGYNHOMWTDLEKYP",
+  "finalDisplay": "LAGY"
+ }
+]

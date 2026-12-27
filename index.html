@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#efe7d8" />
+    <meta
+      name="description"
+      content="Enigma Meow — a complete Enigma M3 and Kriegsmarine M4 simulator in your browser. English and German messages, six interface languages, and a 3D machine you can turn."
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>Enigma Meow</title>
+    <script>
+      // Apply the stored theme and interface language before first paint.
+      (function () {
+        try {
+          var root = document.documentElement;
+          var stored = localStorage.getItem('enigma:theme');
+          var dark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var resolved = stored === 'light' || stored === 'dark' ? stored : dark ? 'dark' : 'light';
+          root.setAttribute('data-theme', resolved);
+          root.style.colorScheme = resolved;
+          var ui = localStorage.getItem('enigma:ui');
+          if (ui) root.lang = ui;
+        } catch (error) {
+          /* storage blocked: keep the defaults above */
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
